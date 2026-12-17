@@ -1,106 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Слайм Лаб — Политика конфиденциальности</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Слайм Лаб — Политика конфиденциальности 5.0 / Privacy Policy</title>
 <style>
-  :root{color-scheme:dark}
-  body{margin:0;background:#0b0718;color:#eee9ff;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-  main{max-width:760px;margin:0 auto;padding:40px 20px 70px}
-  h1{font-size:30px;line-height:1.2;margin:0 0 6px;color:#b8ff3d}
-  h2{font-size:19px;margin:30px 0 8px;color:#ffd166}
-  p,li{color:#cfc8e6}
-  .muted{color:#9b91b5;font-size:13px}
-  a{color:#8ee8ff}
-  .card{background:#15102a;border:1px solid #2b2348;border-radius:16px;padding:18px 20px;margin:22px 0}
-  hr{border:0;border-top:1px solid #2b2348;margin:38px 0}
-  .flag{font-size:13px;background:#2a1630;border:1px solid #5a2a42;color:#ffb3c7;border-radius:10px;padding:8px 12px}
+:root{color-scheme:dark;--bg:#100b1e;--paper:#1a132b;--ink:#f7efff;--muted:#e4d7f0;--soft:#b8a6ca;--line:#403155;--accent:#d9fb9c;--link:#a8edff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 95% -5%,#332044,transparent 45%),var(--bg);color:var(--ink);font:16px/1.64 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:830px;padding:36px 22px 68px;margin:auto}
+a{color:var(--link);text-underline-offset:.18em}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.notice{background:#261d36;border:1px solid #655477;border-left:4px solid #d9fb9c;padding:14px 17px;border-radius:12px;font-size:.94rem;color:#f6ebf8}
+nav{display:flex;gap:16px;margin:23px 0 27px}nav a{display:block;font-weight:650;text-decoration:underline}
+.policy{scroll-margin:16px}header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:24px}h1{font-size:clamp(28px,6vw,46px);line-height:1.09;letter-spacing:-.035em;margin:8px 0 10px;color:var(--accent)}h2{font-size:1.18rem;margin:25px 0 7px;line-height:1.28}p{margin:0 0 12px;color:var(--muted)}
+.kicker{font-size:.82rem;font-weight:bold;letter-spacing:.12em;color:var(--soft)}.edition{margin-bottom:0;font-size:.94rem}.contact{padding:17px 19px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+
+.pending{margin:16px 0 20px;padding:10px 17px;border-left:3px solid #9780bd;background:#241c36;color:var(--muted);border-radius:0 12px 12px 0}
+hr{border:0;border-top:1px solid var(--line);margin:55px 0}.top{display:inline-block;margin-top:14px}.policy ol,.policy ul{padding-left:1.3rem}
+@media print{body{background:#fff;color:#141219}.contact,.notice,.verify,.pending{background:#fff!important;border-color:#8e7e95!important}p,.kicker,h1,a,.notice,.verify,.pending{color:#20202a!important}}
 </style>
-</head>
-<body>
-<main>
-  <h1>Политика конфиденциальности</h1>
-  <p class="muted">Слайм Лаб · Slime Lab · дата вступления в силу: 7 декабря 2026 г.</p>
-
-  <div class="card">
-    <p><b>Разработчик:</b> Danya Games (индивидуальный разработчик).<br>
-    <b>Контакт:</b> через карточку приложения в RuStore (раздел поддержки) или <a href="https://github.com/feziriwe-f1">github.com/feziriwe-f1</a>.</p>
-    <p>Этот документ описывает, какие данные обрабатывает мобильная игра «Слайм Лаб» (Android/RuStore, iOS, Яндекс Игры).</p>
-  </div>
-
-  <h2>1. Какие данные хранятся на устройстве</h2>
-  <p>Прогресс игры хранится локально: монеты, рекорды, открытые скины и формы, уровень и опыт, настройки звука/вибрации, серия ежедневных бонусов. Эти данные не передаются разработчику и удаляются при очистке данных приложения или удалении игры.</p>
-
-  <h2>2. Реклама</h2>
-  <p>Игра бесплатная и монетизируется рекламой. В RuStore-версии используется <b>Yandex Mobile Ads</b> (rewarded и interstitial). SDK настроен как <b>age-restricted</b> и <b>non-personalized</b> (<code>setAgeRestricted(true)</code>, <code>setUserConsent(false)</code>): поведенческая реклама и ремаркетинг для детей не используются.</p>
-  <p>В веб-версии на Яндекс Играх рекламные блоки предоставляет Яндекс. В iOS/Google Play-сборках может использоваться Google AdMob в неперсонализированном режиме. Рекламные сети могут обрабатывать технические данные (IP-адрес, тип устройства, факт показа) в соответствии со своими политиками.</p>
-
-  <h2>3. Донаты и платежи</h2>
-  <p>Добровольная поддержка проекта и покупка виртуальных монет/скина «Меценат» проходят через <b>RuStore Pay</b>. Приложение получает идентификатор товара, идентификатор покупки и сумму. Данные банковской карты обрабатывает RuStore/VK; разработчик не получает и не хранит их. Виртуальные награды не имеют денежной ценности и не обмениваются на деньги.</p>
-
-  <h2>4. Чего мы не собираем</h2>
-  <p>Имя, email, телефон, точную геолокацию, контакты, фото, микрофон, камеру, данные о здоровье и банковские карты. В игре нет чата и пользовательских аккаунтов.</p>
-
-  <h2>5. Дети</h2>
-  <p>Игра рассчитана на детей и подростков (рейтинг 6+). Мы не собираем персональные данные детей осознанно. Реклама для детской аудитории — только неперсонализированная. Родитель может обратиться через карточку приложения в RuStore, чтобы запросить удаление данных.</p>
-
-  <h2>6. Третьи стороны</h2>
-  <ul>
-    <li>Яндекс — <a href="https://yandex.ru/legal/confidential/">политика конфиденциальности</a>;</li>
-    <li>RuStore / VK — <a href="https://www.rustore.ru/help/privacy">политика</a>;</li>
-    <li>Google — <a href="https://policies.google.com/privacy">политика</a> (если используется AdMob);</li>
-    <li>Apple — <a href="https://www.apple.com/legal/privacy/">политика</a> (если применимо).</li>
-  </ul>
-  <p>Мы не продаём данные.</p>
-
-  <h2>7. Хранение и удаление</h2>
-  <p>Локальные данные хранятся до удаления приложения или очистки данных. Платёжные записи хранятся RuStore в соответствии с его политикой. Запросы по данным можно отправить через карточку приложения в RuStore.</p>
-
-  <h2>8. Изменения</h2>
-  <p>Актуальная версия публикуется по этому адресу. При существенных изменениях обновляется дата вступления в силу.</p>
-
-  <hr>
-
-  <h1>Privacy Policy</h1>
-  <p class="muted">Slime Lab · effective date: December 7, 2026</p>
-
-  <div class="card">
-    <p><b>Developer:</b> Danya Games (individual developer).<br>
-    <b>Contact:</b> via the app card in RuStore (support section) or <a href="https://github.com/feziriwe-f1">github.com/feziriwe-f1</a>.</p>
-  </div>
-
-  <h2>1. Data stored on your device</h2>
-  <p>Game progress is stored locally: coins, best scores, unlocked skins and slime forms, level and XP, sound/vibration settings, daily streak. It is not transmitted to the developer and is removed when you clear app data or uninstall the game.</p>
-
-  <h2>2. Advertising</h2>
-  <p>The game is free and supported by ads. The RuStore build uses <b>Yandex Mobile Ads</b> (rewarded and interstitial), configured as <b>age-restricted</b> and <b>non-personalized</b> (<code>setAgeRestricted(true)</code>, <code>setUserConsent(false)</code>). No behavioural advertising or remarketing is used for children.</p>
-  <p>Yandex Games provides ads on the web version. iOS/Google Play builds may use Google AdMob in non-personalized mode. Ad networks may process technical data (IP, device type, impression) under their own policies.</p>
-
-  <h2>3. Donations and payments</h2>
-  <p>Voluntary support and virtual coin/“Patron” skin purchases are processed by <b>RuStore Pay</b>. The app receives a product ID, purchase ID and amount. Card data is processed by RuStore/VK; the developer never receives or stores it. Virtual rewards have no cash value and cannot be exchanged for money.</p>
-
-  <h2>4. What we do not collect</h2>
-  <p>Names, emails, phone numbers, precise location, contacts, photos, microphone, camera, health data or card details. There is no chat or user account system.</p>
-
-  <h2>5. Children</h2>
-  <p>The game is intended for children and teens (6+). We do not knowingly collect children’s personal data. Ads for children are non-personalized. A parent may contact us through the RuStore app card to request deletion.</p>
-
-  <h2>6. Third parties</h2>
-  <ul>
-    <li>Yandex — <a href="https://yandex.ru/legal/confidential/">privacy policy</a>;</li>
-    <li>RuStore / VK — <a href="https://www.rustore.ru/help/privacy">privacy policy</a>;</li>
-    <li>Google — <a href="https://policies.google.com/privacy">privacy policy</a> (if AdMob is used);</li>
-    <li>Apple — <a href="https://www.apple.com/legal/privacy/">privacy policy</a> (if applicable).</li>
-  </ul>
-  <p>We do not sell data.</p>
-
-  <h2>7. Retention and deletion</h2>
-  <p>Local data remains until you clear app data or uninstall. Payment records are retained by RuStore under its policy. Data requests can be sent through the RuStore app card.</p>
-
-  <h2>8. Changes</h2>
-  <p>The current version is published at this URL. The effective date changes when the policy is updated.</p>
-
-</main>
-</body>
-</html>
+</head><body><main id="top">
+<nav aria-label="Язык / Language"><a href="#ru" lang="ru">Русский</a><a href="#en" lang="en">English</a></nav>
+<section id="ru" class="policy" lang="ru">
+<header><span class="kicker">СЛАЙМ ЛАБ · ANDROID / RUSTORE</span><h1>Политика конфиденциальности</h1><p class="edition">Редакция для версии 5.0 · Дата вступления в силу: <time datetime="2026-12-18">18 декабря 2026 г.</time></p></header>
+<p class="contact"><strong>Разработчик:</strong> FZRW-GAMES (индивидуальный разработчик). <strong>Контакт:</strong> <a href="https://www.rustore.ru/catalog/app/com.danyagames.slimelab">раздел поддержки в карточке Slime Lab в RuStore</a> или <a href="https://github.com/feziriwe-f1">профиль разработчика на GitHub</a>.</p>
+<p>Документ описывает обработку данных в Slime Lab для Android, распространяемой через RuStore. Для одиночной игры не нужно вводить имя, телефон или адрес электронной почты. Онлайн-функции, покупки и напоминания описаны для сборок, которые их поддерживают. Редакция для более ранних сборок доступна <a href="https://github.com/feziriwe-f1/slime-lab-legal/blob/94b17e7973a9f15dc720c6c1cd06c37b71b68da7/index.html">в архиве</a>.</p>
+<h2>1. Сохранения на устройстве</h2>
+<p>Одиночный прогресс сохраняется на устройстве: открытые формы и облики, рекорды, заработанные в игре монеты, уровень, ежедневные бонусы и настройки. Эти сохранения отличаются от серверного онлайн-профиля и оплаченного баланса. Сброс прогресса в настройках действует на локальное сохранение. Очистка данных приложения или удаление приложения удаляет локальную копию, но сами по себе не удаляют серверный профиль или записи о покупках.</p>
+<h2>2. Онлайн-профиль и дуэли</h2>
+<p>Для сетевых функций создаётся игровой профиль с внутренним идентификатором. Сервер обрабатывает игровой идентификатор, выбранный псевдоним и один из встроенных аватаров, сведения о комнате и игровые действия, очки, результаты матчей и рейтинг. Эти данные используются для работы дуэлей, переподключения, истории матчей, сезонных наград и таблицы лидеров. В таблице лидеров другим игрокам могут быть видны псевдоним, игровой аватар, публичный игровой тег и рейтинг.</p>
+<p>Если отправить ссылку или код комнаты через системное меню «Поделиться», ими сможет воспользоваться получатель. Не размещайте приглашение публично, если хотите сыграть с конкретным человеком. Для переноса онлайн-профиля на другое устройство можно создать отдельный код переноса. Его не следует отправлять другим людям. Одиночное сохранение при таком переносе не переносится.</p>
+<h2>3. Покупки и подписки</h2>
+<p>Если в игре доступна оплата, её проводит RuStore Pay. Для сопоставления покупки с профилем игре и RuStore нужен внутренний идентификатор игрока. Игровой сервер использует идентификаторы и статусы заказов, сведения о приобретённых товарах и подписках для проверки и восстановления покупок, начисления содержимого и учёта возвратов. Игровой профиль не запрашивает платёжные реквизиты. Данные, вводимые в платёжном окне RuStore, обрабатывает RuStore; разработчик не хранит данные банковских карт в игровом профиле. См. <a href="https://www.rustore.ru/help/privacy">политику RuStore</a>.</p>
+<h2>4. Реклама и технические данные</h2>
+<p>Если реклама доступна, игра показывает видео за награду только по выбору игрока. В RuStore-сборке 5.0 нет рекламных баннеров и межстраничной рекламы. Используется Yandex Mobile Ads с настройками для детской аудитории, без персонализированной рекламы. При показе рекламы и сетевом обмене могут обрабатываться технические сведения: IP-адрес, характеристики устройства и сведения о показе ролика. Игра не запрашивает доступ к системной геолокации, контактам, фото, камере или микрофону. См. <a href="https://yandex.ru/legal/confidential/">политику Яндекса</a>.</p>
+<h2>5. Уведомления</h2>
+<p>В версии 5.0 со сборкой 19 и новее напоминания выключены по умолчанию. В Android может появиться системное окно разрешения уведомлений. Само разрешение не включает напоминания: их категории выбираются в разделе «Настройки → Напоминания». Напоминания выключаются там же или в настройках Android.</p>
+<p>Можно включить напоминание о доступной ежедневной награде или редкое предложение сыграть. Для расписания на устройстве используются выбранные категории, время и вид последнего уведомления, дата ежедневного подарка из локального сохранения и, при включённой категории «Поиграть», время последнего запуска партии. Игра планирует эти напоминания на устройстве без отправки push-токена или обращения к серверу уведомлений. В более ранних сборках этот режим может быть недоступен.</p>
+<h2>6. Хранение, удаление и обращения</h2>
+<p>Локальными данными можно управлять через настройки приложения и Android. По вопросам об онлайн-профиле и данных можно обратиться через <a href="https://www.rustore.ru/catalog/app/com.danyagames.slimelab">раздел поддержки в карточке Slime Lab в RuStore</a>. Данные банковской карты и другие сведения, которые обрабатывает RuStore в своём платёжном окне, относятся к обработке со стороны платёжного сервиса.</p>
+<p>В версии 5.0 со сборкой 19 и новее при доступности соответствующего сервера свой онлайн-профиль можно удалить через «Настройки → Удалить онлайн-профиль». Перед удалением завершите текущую игру и дождитесь завершения незаконченной покупки, если она есть. Затем введите «УДАЛИТЬ» и нажмите «Удалить навсегда». После подтверждения отзываются все сессии и коды переноса. Из действующей базы удаляются сведения профиля и ваши записи о матчах, рейтинг, сезонные данные и связанный с профилем игровой кошелёк. В истории соперника остаются его собственные результаты, но без сведений о вашем профиле. Соло-прогресс на устройстве не удаляется.</p>
+<p>После удаления для защиты от повторного начисления остаётся техническая отметка, рассчитанная из идентификатора уже обработанного счёта. В ней нет номера счёта в явном виде, ссылки на игровой профиль, товара или суммы. Мы используем её только для защиты от повторного начисления и не настроили для неё автоматическое удаление через фиксированное число дней. Удаление профиля не отменяет подписку или списания в RuStore. Подписками можно управлять в RuStore; изменения в игре не удаляют данные, хранящиеся у RuStore. Резервные копии не очищаются этим действием немедленно.</p>
+<p>Данные, привязанные к онлайн-профилю, хранятся в действующей базе, пока профиль существует. Для отдельного технического журнала сервиса Slime Lab настроена ротация со сроком хранения 14 дней. Для проверенных локальных резервных копий базы Slime Lab, подпадающих под автоматическую ротацию, срок хранения составляет 30 дней. Копии удаляются после истечения срока при очередной проверке. До удаления копии в ней могут оставаться данные удалённого профиля. Эти сроки не распространяются на общесистемные журналы, хранение у сторонних поставщиков и техническую отметку покупки, описанную выше.</p>
+<h2>7. Детская аудитория</h2>
+<p>Игра рассчитана на аудиторию 6+. В онлайн-профиле рекомендуем использовать вымышленный ник. Не пишите в нике или в запросе поддержки свои пароли, номер телефона, адрес или коды переноса. Родитель или законный представитель может обратиться через контакт поддержки по вопросам данных ребёнка.</p>
+<a class="top" href="#top">К началу</a>
+</section>
+<hr>
+<section id="en" class="policy" lang="en">
+<header><span class="kicker">SLIME LAB · ANDROID / RUSTORE</span><h1>Privacy Policy</h1><p class="edition">Revision for version 5.0 · Effective date: <time datetime="2026-12-18">18 December 2026</time></p></header>
+<p class="contact"><strong>Developer:</strong> FZRW-GAMES (individual developer). <strong>Contact:</strong> the <a href="https://www.rustore.ru/catalog/app/com.danyagames.slimelab">support section of the Slime Lab listing in RuStore</a> or the <a href="https://github.com/feziriwe-f1">developer’s GitHub profile</a>.</p>
+<p>This notice describes how the RuStore edition of Slime Lab for Android handles data. You do not have to enter a name, phone number or email address to play solo. The descriptions of online features, payments and reminders apply to builds that support them. The policy for earlier builds is available <a href="https://github.com/feziriwe-f1/slime-lab-legal/blob/94b17e7973a9f15dc720c6c1cd06c37b71b68da7/index.html">in the archive</a>.</p>
+<h2>1. Saves on your device</h2>
+<p>Solo progress is saved on your device, including unlocked forms and skins, best scores, coins earned in the game, level, daily rewards and settings. These saves are separate from the online profile and paid balance. Resetting progress in settings affects the local save. Clearing app data or uninstalling the game removes the local copy, but does not by itself delete the server profile or purchase records.</p>
+<h2>2. Online profiles and duels</h2>
+<p>Online features create a game profile with an internal ID. The server processes the game ID, chosen nickname and built-in avatar, room and in-game activity, scores, match results and rating. This data is used to run duels, reconnect players, display match history and rankings, and award season rewards. Other players may see your nickname, game avatar, public player tag and rating in the leaderboard.</p>
+<p>If you send a room link or code using the Android share menu, the recipient can use it. Do not post an invitation publicly if you want to play with a specific person. You can generate a separate code to move your online profile to another device. Keep the transfer code private. It does not transfer your solo save.</p>
+<h2>3. Purchases and subscriptions</h2>
+<p>When in-game payments are available, RuStore Pay processes them. The game and RuStore use an internal player ID to match a purchase to the right profile. The game server uses order identifiers and statuses and information about purchased items and subscriptions to verify and restore purchases, deliver items and account for refunds. Your game profile does not ask for payment details. RuStore processes information entered in its checkout, and the developer does not store card details in the game profile. See <a href="https://www.rustore.ru/help/privacy">RuStore’s privacy policy</a>.</p>
+<h2>4. Advertising and technical data</h2>
+<p>When ads are available, players choose whether to watch a video for a reward. The RuStore version 5.0 does not display banner or interstitial ads. It uses Yandex Mobile Ads with settings for younger audiences and without personalised advertising. Showing ads and operating network connections may involve technical information such as IP address, device characteristics and ad impressions. The game does not request system location, contacts, photos, camera or microphone access. See <a href="https://yandex.ru/legal/confidential/">Yandex’s privacy policy</a>.</p>
+<h2>5. Notifications</h2>
+<p>Starting with build 19 of version 5.0, reminders are off by default. Android may display a system notification permission prompt. Granting permission does not turn reminders on. You can choose categories under Settings → Reminders and turn them off there or in Android settings.</p>
+<p>You can choose a reminder when a daily reward is available or an occasional invitation to play. The device uses your selected categories, the time and type of the last notification, the date of the daily reward from your local save and, if play reminders are enabled, the time you last started a game. Reminders are scheduled on the device without sending a push token or contacting a notification server. This mode may not be available in earlier builds.</p>
+<h2>6. Retention, deletion and enquiries</h2>
+<p>Local data can be managed through the game and Android settings. For questions about your online profile and data, use the <a href="https://www.rustore.ru/catalog/app/com.danyagames.slimelab">support section of the Slime Lab listing in RuStore</a>. Card details and other information handled by RuStore in its checkout are processed by the payment provider.</p>
+<p>In version 5.0 build 19 or later, when the matching server is available, you can delete your own profile under Settings → Delete online profile. Finish your current game and wait for any pending purchase to finish before deleting. Then type “DELETE” and select “Delete permanently”. Confirming deletion revokes all sessions and transfer codes. The active database removes the profile details, your match records, rating, season data and linked in-game wallet. Opponents retain their own results, without details about your profile. Your solo progress on the device is not deleted.</p>
+<p>To prevent duplicate credits, a technical marker derived from the identifier of a previously processed invoice remains. It does not contain the invoice number in plain text, a link to the game profile, the item or the amount. We use it only to prevent duplicate credits. There is no automatic deletion schedule based on a fixed number of days for this marker. Deleting your game profile does not cancel RuStore subscriptions or charges. You can manage subscriptions in RuStore. Changes in the game do not delete data that RuStore holds. This action does not remove backup copies immediately.</p>
+<p>Data linked to an online profile is kept in the active database while the profile exists. The dedicated Slime Lab service journal is subject to a 14-day retention setting. Verified local backups of the Slime Lab database covered by automatic rotation have a 30-day retention period. Expired copies are removed at the next scheduled check. A copy may contain information from a deleted profile until the copy is removed. These periods do not apply to system-wide logs, data kept by third-party providers or the technical invoice marker described above.</p>
+<h2>7. Younger players</h2>
+<p>The game is intended for ages 6 and up. We recommend choosing a made-up nickname. Do not include passwords, a phone number, an address or transfer codes in your nickname or a support request. A parent or guardian can use the support contact for questions about a child’s data.</p>
+<a class="top" href="#top">Back to top</a>
+</section>
+</main></body></html>
